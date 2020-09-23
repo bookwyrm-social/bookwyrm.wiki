@@ -19,6 +19,8 @@
       1. Author details
       1. Edit author details
    1. Book list
+   1. Individual post
+   1. Tag page / list of tagged books
 # Re-used Components
    1. Individual post
       - with or without replies and parent context
