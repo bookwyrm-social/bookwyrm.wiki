@@ -1,5 +1,3 @@
-# Use cases
-
 Who would use this application, and what would they want to do with it? Users contain multitudes.
 1. Reading tracker
    - Keep track of when a book was started and finished
